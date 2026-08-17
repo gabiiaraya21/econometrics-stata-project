@@ -1,3 +1,13 @@
+* =======================================================================================================================================================
+* Econometrics Project - Household Income and Consumption in Chile
+* Author: Gabriela Araya Briones
+* Software: Stata
+* Data: Encuesta Financier de Hogares (EFH) 2024 - Banco Central de Chile
+* Description:
+* This script performs data preparation, variable construction, OLS estimation, diagnostic tests and instrumental variables estimation using 2SLS.
+* =======================================================================================================================================================
+
+
 g consumo = gasto_m_super + gasto_m_almacen + gasto_m_agua + gasto_m_luz + gasto_m_gas + gasto_m_lena + gasto_m_internet + gasto_m_fono + gasto_m_gcomun + gasto_m_tpublico + gasto_m_bencina + gasto_m_tag + gasto_m_cmedicas + gasto_m_exmedicos + gasto_m_medicamentos  
 
 g lnconsumo = ln(consumo)
